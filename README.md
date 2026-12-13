@@ -193,7 +193,7 @@ For an autoregressive model, a prompt becomes a sequence of token IDs. Given pre
 For a generated sequence $y_1,\ldots,y_n$ conditioned on input $x$:
 
 $$
-P(y_1,\ldots,y_n\mid x)=\prod_{t=1}^{n}P(y_t\mid x,y_{<t})
+P(y_1,\ldots,y_n\mid x)=\prod_{t=1}^{n}P(y_t\mid x,y_{\lt t})
 $$
 
 ```mermaid
